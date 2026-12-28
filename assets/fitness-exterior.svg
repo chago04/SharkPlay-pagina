@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+  <title id="title">Ejercicio al aire libre</title>
+  <desc id="desc">Ilustración conceptual de dos estaciones de ejercicio exterior en un parque.</desc>
+  <rect width="1000" height="420" fill="#e9f2ef"/>
+  <circle cx="840" cy="90" r="45" fill="#c6e46e" opacity=".75"/>
+  <path d="M0 315c120-70 208-36 320-6s212 47 337-6 227-65 343-15v132H0Z" fill="#d8e9e2"/>
+  <path d="M0 360c140-38 229-25 354-3s235 29 346-3 204-30 300-6v72H0Z" fill="#c7e0d5"/>
+  <g fill="none" stroke="#0b5272" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M278 88v258M263 346h31M262 112h33" stroke-width="12"/>
+    <path d="M269 143h-88m97 0h86M181 143l-25 40m202-40 25 40" stroke-width="8"/>
+    <path d="M178 183v65m-17-45h34m-17 44 30 75m-47-75-30 75m126-139v65m-17-45h34m-17 44 30 75m-47-75-30 75" stroke-width="7"/>
+    <path d="M163 323h38m-95 0h34m126 0h38m-95 0h34" stroke-width="10"/>
+    <path d="M674 88v258m-16 0h32M658 112h32" stroke-width="12"/>
+    <path d="M665 144h-83m99 0h84M582 144l-21 48m199-48 21 48" stroke-width="8"/>
+    <path d="M575 192q52-40 104 0m-104 2v65m104-65v65m-104 0 29 65m75-65-29 65" stroke-width="7"/>
+    <path d="M548 323h38m-96 0h34m153 0h38m-95 0h34" stroke-width="10"/>
+  </g>
+  <g fill="#43a9a9">
+    <circle cx="180" cy="210" r="7"/><circle cx="354" cy="210" r="7"/>
+    <circle cx="575" cy="205" r="7"/><circle cx="781" cy="205" r="7"/>
+  </g>
+  <path d="M78 345h844" stroke="#93bca9" stroke-width="3" stroke-linecap="round"/>
+</svg>
